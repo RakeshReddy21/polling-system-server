@@ -17,7 +17,6 @@ This project is the backend for a real-time polling system that allows teachers 
 Make sure you have the following installed:
 - Node.js (developed with 22.5.1)
 - npm
-- MongoDB
 
 ### Installation
 
@@ -32,15 +31,12 @@ Make sure you have the following installed:
    npm install
    ```
 
-3. Install and start the MongoDB service:
-   ```bash
-   mongod
-   ```
-
-4. Start the backend server:
+3. Start the backend server:
    ```bash
    npm start
    ```
+
+**Note:** The application is configured to use MongoDB Atlas cloud database. No local MongoDB installation is required.
 
 ## Running the Application
 
