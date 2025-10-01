@@ -17,10 +17,7 @@ app.use(express.json());
 
 const port = process.env.PORT || 5000;
 
-const DB =
-  process.env.NODE_ENV === "production"
-    ? process.env.MONGODB_URL
-    : "mongodb+srv://rkonda863_db_user:nyvms6Re1k2Gaz83@polling-system.ij5sdei.mongodb.net/?retryWrites=true&w=majority&appName=polling-system";
+const DB = process.env.MONGODB_URL || "mongodb+srv://rkonda863_db_user:nyvms6Re1k2Gaz83@polling-system.ij5sdei.mongodb.net/?retryWrites=true&w=majority&appName=polling-system";
 
 mongoose
   .connect(DB)
